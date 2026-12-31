@@ -1,4 +1,4 @@
-# AI Project Memory
+# Project Memory Skill
 
 `project-memory` 是一个帮助 AI 查阅和维护项目知识的 Skill。它让新会话能从项目本身找到设计理由、使用方依赖和经过验证的经验，判断这些依据在当前版本中是否仍然适用。
 
@@ -15,7 +15,7 @@
 确保当前环境有权读取此仓库，然后向 Codex 发送以下请求。
 
 ```text
-$skill-installer 请为当前用户全局安装 https://github.com/CainDez/ai-project-memory/tree/main/skills/project-memory
+$skill-installer 请为当前用户全局安装 https://github.com/CainDez/project-memory-skill/tree/main/skills/project-memory
 ```
 
 安装器默认将技能放入 `~/.codex/skills/project-memory`。若已设置 `CODEX_HOME`，安装位置为 `$CODEX_HOME/skills/project-memory`。
